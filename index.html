@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Typing Speed Challenge</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <img src="typing.png" alt="C:\Users\my computer\OneDrive\Desktop\webpage\Typing Speed Test\typing.png">
+  <h2>⚡ Typing Speed Challenge</h2>
+
+  <input type="text" id="username" placeholder="Enter your nickname" maxlength="12">
+
+  <select id="difficulty">
+    <option value="easy">Easy</option>
+    <option value="medium">Medium</option>
+    <option value="hard">Hard</option>
+  </select>
+
+  <div class="text-display" id="textDisplay"></div>
+
+  <textarea id="input" placeholder="Start typing to begin..."></textarea>
+
+  <div class="stats">
+    <div>⏱ <span id="time">30</span>s</div>
+    <div>⚡ <span id="wpm">0</span> WPM</div>
+    <div>🎯 <span id="accuracy">0</span>%</div>
+  </div>
+
+  <div class="scoreboard hidden" id="scoreboard">
+    <h3>🏆 Results</h3>
+    <p>Speed: <span id="finalWpm"></span> WPM</p>
+    <p>Accuracy: <span id="finalAccuracy"></span>%</p>
+    <p id="recommendation"></p>
+  </div>
+
+  <button id="nextBtn" class="hidden">Next Challenge</button>
+
+  <div>📘 Progress: <span id="progress">1 / 10</span></div>
+</div>
+
+<div class="leaders">
+  <h3>🏆 Score Leaders</h3>
+  <ul id="leaderList"></ul>
+</div>
+
+<audio id="keySound" src="key.mp3"></audio>
+<audio id="finishSound" src="finish.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
